@@ -1,6 +1,6 @@
 User-agent: *
-Disallow: /css
-Disallow: /js
-Disallow: /images
+Disallow: /css/
+Disallow: /js/
+Disallow: /images/
 
-Sitemap: https://www.starstable.com/sitemap.xml
+Sitemap: https://sumarnott.github.io/my-site/sitemap.xml
