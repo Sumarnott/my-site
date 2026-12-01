@@ -1,6 +1,6 @@
 function f1() {
-    window.location.href = 'about-me/index.html';
+    window.location.href = '/about-me';
 }
 function f2() {
-    window.location.href = 'portfolio/index.html';
+    window.location.href = '/portfolio';
 }
